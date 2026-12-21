@@ -1,0 +1,4 @@
+Order number,Title,Description,Additional commands,Tech stack (optional),Status
+1,Add an expense,"As a user I want to add an expense with an amount, a category (Food, Travel, Bills, Other) and a date so that I can track my spending. Amount must be more than 0. Show a clear error if it is empty or 0.",Keep it to one page. Save expenses in the browser (localStorage).,"HTML, CSS and plain JavaScript",todo
+2,See the total and delete an expense,"As a user I want to see all my expenses in a list with the total at the top, and delete one I added by mistake, so that I know how much I spent.",Newest expense first.,,todo
+3,Filter by category,"As a user I want to filter the list by category so that I can see how much I spent on one thing. The total shows only the filtered expenses.",,,todo
