@@ -83,7 +83,7 @@ This Lite version is the core idea. The **Spec-First AI SDLC Kit** is the comple
 | GitHub Issues, markdown stories and Azure DevOps (Jira and Linear coming soon) | | ✅ |
 | Email support | | ✅ |
 
-**Get it:** [$14 on Gumroad](https://specfirst.gumroad.com/l/yukref?utm_source=github) · 🇮🇳 [₹499 on Topmate (UPI)](https://topmate.io/bozza/2461507)
+**Get it:** [$14 on Gumroad](https://specfirst.gumroad.com/l/yukref?utm_source=github) · 🇮🇳 [₹499 on Topmate (UPI)](https://topmate.io/spec_labs/2461507)
 
 ## Questions?
 
